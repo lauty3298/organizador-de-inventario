@@ -1,0 +1,44 @@
+{
+    "1": {
+        "nombre": "bahiana",
+        "tamaño": 24,
+        "precio": 10000,
+        "stock": 2,
+        "etiqueta": [
+            "yeso",
+            "imagen"
+        ]
+    },
+    "2": {
+        "nombre": "ode",
+        "tamaño": "22",
+        "precio": 15000.0,
+        "stock": 25,
+        "etiqueta": [
+            "yeso",
+            "imagen",
+            "umbanda"
+        ]
+    },
+    "3": {
+        "nombre": "exu omulu",
+        "tamaño": "23",
+        "precio": 25000.0,
+        "stock": 4,
+        "etiqueta": [
+            "yeso",
+            "hombre",
+            "muerto"
+        ]
+    },
+    "4": {
+        "nombre": "bahiano",
+        "tamaño": "22",
+        "precio": 20000.0,
+        "stock": 5,
+        "etiqueta": [
+            "imagen",
+            "yeso"
+        ]
+    }
+}
